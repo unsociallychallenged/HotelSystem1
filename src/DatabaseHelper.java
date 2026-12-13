@@ -32,7 +32,7 @@ class DatabaseHelper
 	private static final String DB_NAME = "hotel_db";
 	private static final String OPTIONS = "?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC";
 	private static final String USER = "root";
-	private static final String PASSWORD = "K14avifa";   // <-- put your MySQL password here
+	private static final String PASSWORD = "";   // <-- put your MySQL password here
 
 	// One connection is opened and then re-used by every method
 	private static Connection connection = null;
