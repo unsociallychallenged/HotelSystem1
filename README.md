@@ -15,7 +15,7 @@ There are 2 simple ways to run the Hotel Management System:
   2. javac *.java                    
      java -cp ".;mysql-connector-j-26.10.0.jar" Main
 
-Username: Admin
+Username: Admin                      
 Password: Admin123
 
 
