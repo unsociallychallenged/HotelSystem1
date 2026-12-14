@@ -3,12 +3,12 @@
  * ----------------------------
  * Represents any hotel room. It is ABSTRACT, which means we can never write
  * "new Room(...)" - we can only create a specific kind of room
- * (SingleRoom, DoubleRoom or SuiteRoom) that EXTENDS this class.
+ * (SingleRoom, DoubleRoom or SuiteRoom) that EXTENDS this class
  *
  * The two abstract methods have no body here. Every subclass is FORCED to
  * provide its own version (this is POLYMORPHISM through method overriding):
  * when we call room.getPricePerNight() Java automatically runs the version that
- * belongs to the real type of the object (single, double or suite).
+ * belongs to the real type of the object (single, double or suite)
  */
 abstract class Room
 {
