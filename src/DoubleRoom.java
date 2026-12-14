@@ -1,5 +1,5 @@
 /**
- * DoubleRoom - a room for two people (SUB CLASS of Room).
+ * DoubleRoom - a room for two people (SUB CLASS of Room)
  */
 class DoubleRoom extends Room
 {
