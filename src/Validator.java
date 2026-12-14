@@ -4,11 +4,11 @@ import java.time.format.DateTimeParseException;
 /**
  * Validator
  * ---------
- * A small utility class that holds all the input-checking rules in ONE place.
+ * A small utility class that holds all the input-checking rules in ONE place
  * Every method is static, so we can call them without creating an object,
  * e.g. Validator.isValidPhone("0771234567").
  * Keeping the rules here avoids repeating the same code in every form
- * (this is called code reuse) and makes the rules easy to change later.
+ * (this is called code reuse) and makes the rules easy to change later
  */
 class Validator
 {
