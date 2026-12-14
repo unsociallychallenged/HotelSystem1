@@ -11,7 +11,7 @@ import javax.swing.JOptionPane;
 /**
  * DatabaseHelper
  * --------------
- * The ONLY class that talks to MySQL (using JDBC - Java Database Connectivity).
+ * The ONLY class that talks to MySQL (using JDBC - Java Database Connectivity)
  * Every SQL statement in the program is written here, so the rest of the
  * program does not need to know any SQL.
  *
