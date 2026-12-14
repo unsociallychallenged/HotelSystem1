@@ -9,7 +9,7 @@ import java.awt.event.ActionListener;
  * --------
  * The main menu. From here the user opens the Guest, Room or Reservation screen,
  * or logs out. While another screen is open this menu is hidden; when that
- * screen is closed it calls showAgain() to bring this menu back.
+ * screen is closed it calls showAgain() to bring this menu back
  */
 class HomeForm
 {
