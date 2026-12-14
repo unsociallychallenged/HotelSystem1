@@ -2,7 +2,7 @@
  * Guest  (SUB CLASS / CHILD CLASS of Person)
  * ------------------------------------------
  * A hotel guest. It inherits name and phone from Person and adds its own
- * data: a guest ID and an NIC number.
+ * data: a guest ID and an NIC number
  */
 class Guest extends Person
 {
