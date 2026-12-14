@@ -1,6 +1,6 @@
 /**
- * SingleRoom - a room for one person (SUB CLASS of Room).
- * It overrides the two abstract methods of Room with its own type and price.
+ * SingleRoom - a room for one person (SUB CLASS of Room)
+ * It overrides the two abstract methods of Room with its own type and price
  */
 class SingleRoom extends Room
 {
