@@ -69,7 +69,7 @@ class UiHelper
 
 	// Creates a table model whose cells cannot be edited by typing in the table.
 	// "new DefaultTableModel(...) { ... }" is an ANONYMOUS SUBCLASS: we inherit
-	// from DefaultTableModel and OVERRIDE isCellEditable to always return false.
+	// from DefaultTableModel and OVERRIDE isCellEditable to always return false
 	public static DefaultTableModel makeReadOnlyModel(String[] columns)
 	{
 		return new DefaultTableModel(columns, 0)
