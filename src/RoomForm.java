@@ -20,7 +20,7 @@ import java.time.LocalDate;
  * --------
  * Room management screen - full CRUD for rooms.
  * The price is NOT typed in: it comes from the room type (Single / Double / Suite),
- * because each subclass of Room decides its own price (polymorphism).
+ * because each subclass of Room decides its own price (polymorphism)
  */
 class RoomForm
 {
