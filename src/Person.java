@@ -3,7 +3,7 @@
  * ------------------------------------
  * Holds the details that every person in the system has: a name and a phone number.
  * Guest extends this class, so Guest automatically gets these fields and methods
- * (this is INHERITANCE - "a Guest IS-A Person").
+ * (this is INHERITANCE - "a Guest IS-A Person")
  *
  * ENCAPSULATION: the fields are private, so other classes cannot change them
  * directly. They must use the public getters/setters.
